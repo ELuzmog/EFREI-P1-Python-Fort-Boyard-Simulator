@@ -34,9 +34,9 @@ cd FortBoyardSimulator
 
 - Éventuellement, des exemples de commandes ou des cas d'utilisation :
 Suivez les instructions affichées dans le terminal pour :
-Composer une équipe.
-Participer aux épreuves.
-Accéder à la salle du trésor.
+Composer une équipe ;
+Participer aux épreuves ;
+Accéder à la salle du trésor ;
 
 ## Docmumentation Technique :
 
@@ -45,21 +45,21 @@ Accéder à la salle du trésor.
 ### Chronologie du Projet :
 
 - 28/11/2024 :
-Création initial du répertoire sur GitHub (Joseph)
+Création initial du répertoire sur GitHub (Joseph) ;
 
 - 29/11/2024 :
-Création, Développement et Concrétisation de la partie enigme_pere_fouras.py (Calixte)
-Création et Développement de la partie epreuves_mathematiques.py (Joseph)
+Création, Développement et Concrétisation de la partie enigme_pere_fouras.py (Calixte) ;
+Création et Développement de la partie epreuves_mathematiques.py (Joseph) ;
 
 - 30/11/2024 :
-Développement et Concrétisation de la partie epreuves_mathematiques.py (Joseph)
+Développement et Concrétisation de la partie epreuves_mathematiques.py (Joseph) ;
 
 - 01/12/2024 :
-Création et Développement de la partie epreuves_hasard.py (Joseph)
+Création et Développement de la partie epreuves_hasard.py (Joseph) ;
 
 ### Répartition des Tâches :
-Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py
-Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py
+Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;
+Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py ;
 
 ## Tests et Validation :
 
