@@ -57,6 +57,9 @@ Développement et Concrétisation de la partie epreuves_mathematiques.py (Joseph
 - 01/12/2024 :
 Création et Développement de la partie epreuves_hasard.py (Joseph) ;
 
+- 02/12/2024 :
+Développement et Concrétisation de la partie epreuves_hasard.py (Joseph) ;
+
 ### Répartition des Tâches :
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;
 Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py ;
