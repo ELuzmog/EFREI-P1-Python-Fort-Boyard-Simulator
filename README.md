@@ -58,7 +58,7 @@ Développement et Concrétisation de la partie epreuves_mathematiques.py (Joseph
 Création et Développement de la partie epreuves_hasard.py (Joseph) ;
 
 - 02/12/2024 :
-Développement et Concrétisation de la partie epreuves_hasard.py (Joseph) ;
+Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale (Joseph) ;
 
 ### Répartition des Tâches :
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;
