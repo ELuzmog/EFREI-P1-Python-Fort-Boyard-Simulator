@@ -71,6 +71,6 @@ def epreuve_hasard():
     ]
 
     epreuve = random.choice(epreuves)
-    resultat = epreuve()  # Appelle la fonction sélectionnée
+    resultat = epreuve()
 
     return resultat
