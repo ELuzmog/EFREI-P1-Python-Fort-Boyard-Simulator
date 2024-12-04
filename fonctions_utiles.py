@@ -51,7 +51,7 @@ def menu_epreuves() -> int:
 def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
     for i in range(len(equipe)):
         joueur = equipe[i]
-        print(f"{i+1}. {joueur['nom']}, ({joueur['profession']}) - {joueur['role']}")
+        print("{}. {}, () - {}".format(i+1, joueur['nom'], joueur['profession'], joueur['role']))
 
     choix = int(input("Choix: "))
 
