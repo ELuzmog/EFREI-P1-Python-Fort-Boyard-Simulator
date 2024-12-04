@@ -30,7 +30,6 @@ def composer_equipe() -> list[dict[str, str, str, int]]:
         equipe.append(joueur)
 
     if leader == False:
-        leader = True
         print("Aucun leader n'ayant été choisi, le joueur 1 devient leader.")
         equipe[0]["role"] = "Leader"
 
@@ -46,6 +45,10 @@ def menu_epreuves() -> int:
 
     choix = int(input("Choix: "))
 
+    while choix <= 0 or choix > 4:
+        print("Il faut un nombre entre 1 et 4.")
+        choix = int(input("Choix: "))
+
     return choix
 
 def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
@@ -54,6 +57,10 @@ def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
         print("{}. {}, ({}) - {}".format(i+1, joueur['nom'], joueur['profession'], joueur['role']))
 
     choix = int(input("Choix: "))
+
+    while choix <= 0 or choix > 4:
+        print("Il faut un nombre entre 1 et {}.".format(len(equipe)))
+        choix = int(input("Choix: "))
 
     return choix
 
