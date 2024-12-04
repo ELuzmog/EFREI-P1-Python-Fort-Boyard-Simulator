@@ -45,20 +45,23 @@ Accéder à la salle du trésor ;
 ### Chronologie du Projet :
 
 - 28/11/2024 :
-Création initial du répertoire sur GitHub (Joseph) ;
+Création initial du répertoire sur GitHub ;
 
 - 29/11/2024 :
-Création, Développement et Concrétisation de la partie enigme_pere_fouras.py (Calixte) ;
-Création et Développement de la partie epreuves_mathematiques.py (Joseph) ;
+Création, Développement et Concrétisation de la partie enigme_pere_fouras.py ;
+Création et Développement de la partie epreuves_mathematiques.py ;
 
 - 30/11/2024 :
-Développement et Concrétisation de la partie epreuves_mathematiques.py (Joseph) ;
+Développement et Concrétisation de la partie epreuves_mathematiques.py ;
 
 - 01/12/2024 :
-Création et Développement de la partie epreuves_hasard.py (Joseph) ;
+Création et Développement de la partie epreuves_hasard.py ;
 
 - 02/12/2024 :
-Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale (Joseph) ;
+Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale ;
+
+- 03/12/2024 :
+Développement et Concrétisation de la partie fonction_utiles.py, epreuve_finale.py, main.py
 
 ### Répartition des Tâches :
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;

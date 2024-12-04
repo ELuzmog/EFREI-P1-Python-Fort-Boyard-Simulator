@@ -1,7 +1,7 @@
 from json import load
 from random import choice
 
-def charger_enigmes(fichier : str):
+def charger_enigmes(fichier: str):
     with open(fichier, encoding="utf-8") as f:
         contenu = load(f)
         contenu = list(contenu)
