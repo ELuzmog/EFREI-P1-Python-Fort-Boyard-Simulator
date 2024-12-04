@@ -27,7 +27,7 @@ def epreuve_math_factorielle():
 def est_premier(n):
     if n <= 1:
         return False
-    for i in range(2, int(n**0.5) + 1):  # Test des diviseurs jusqu'à √n
+    for i in range(2, int(n**0.5) + 1):
         if n % i == 0:
             return False
     return True
@@ -41,7 +41,7 @@ def premier_plus_proche(n):
 # [3.1.3] Fonction : épreuve mathématique des nombres premiers
 def epreuve_math_premier():
     n = random.randint(10, 20)
-    print("Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier le plus proche de {}.".format(n))
+    print("Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
 
     reponse = int(input("Votre réponse : "))
 
@@ -70,8 +70,8 @@ def epreuve_roulette_mathematique():
             resultat += n
     elif operation == "soustraction":
         resultat = nombres[0]
-        for n in nombres[1:]:
-            resultat -= n
+        for i in range(1, len(nombres)):
+            resultat -= nombres[i]
     elif operation == "multiplication":
         resultat = 1
         for n in nombres:
