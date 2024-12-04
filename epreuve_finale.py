@@ -2,7 +2,7 @@ from json import load
 from random import choice
 
 def salle_De_Tresor():
-    with open("C:/Users/Utilisateur/Documents/Efrei/Info/pyfort-pham-mansion-a/data/indicesSalle.json", encoding="utf-8") as f:
+    with open("/data/indicesSalle.json", encoding="utf-8") as f:
         jeu_tv = load(f)
         annee = choice(list(jeu_tv["Fort Boyard"].keys()))
         emission = choice(list(jeu_tv["Fort Boyard"][annee].keys()))
