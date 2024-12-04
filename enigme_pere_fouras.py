@@ -26,8 +26,8 @@ def enigme_pere_fouras() -> bool:
         tentatives -= 1
 
         if tentatives > 0:
-            print("La réponse est fausse, il vous reste", tentatives, "tentative(s).")
+            print("La réponse est fausse, il vous reste {} tentative(s).".format(tentatives))
         else:
             print("La réponse est fausse, il vous reste aucune tentative, vous avez donc échoué à l'énigme.")
-            print("La solution était :", enigme["reponse"])
+            print("La solution était : {}".format(enigme["reponse"]))
             return False
