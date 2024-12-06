@@ -17,9 +17,9 @@ def composer_equipe() -> list[dict[str, str, str, int]]:
     for i in range(1, nombre_joueur+1):
         print("JOUEUR", i)
         joueur = {}
-        joueur["nom"] = input("Quel est votre nom ? ")
-        joueur["profession"] = input("Quel est votre profession ? ")
-        joueur["role"] = input("Etes-vous le leader de votre équipe ? (oui/non) ")
+        joueur["nom"] = input("[Joueur] > Quel est votre nom ? ")
+        joueur["profession"] = input("[Joueur] > Quel est votre profession ? ")
+        joueur["role"] = input("[Joueur] > Etes-vous le leader de votre équipe ? (oui/non) ")
         if joueur["role"].lower() == "oui":
             joueur["role"] = "Leader"
             leader = True
@@ -30,7 +30,7 @@ def composer_equipe() -> list[dict[str, str, str, int]]:
         equipe.append(joueur)
 
     if leader == False:
-        print("Aucun leader n'ayant été choisi, le joueur 1 devient leader.")
+        print("[Jeu] > Aucun leader n'ayant été choisi, le joueur 1 devient donc le leader.")
         equipe[0]["role"] = "Leader"
 
     return equipe
@@ -38,16 +38,16 @@ def composer_equipe() -> list[dict[str, str, str, int]]:
 def menu_epreuves() -> int:
     epreuves = ["Épreuve de Mathématiques", "Épreuve de Logique", "Épreuve de hasard", "Enigme du Père Fouras"]
     
-    print("Veuillez choisir une épreuve")
+    print("[Jeu] > Veuillez choisir une épreuve parmi ceux qui sont proposées :")
 
     for i in range(len(epreuves)):
         print("{}. {}".format(i+1, epreuves[i]))
 
-    choix = int(input("Choix: "))
+    choix = int(input("[Joueur] > Votre choix: "))
 
     while choix <= 0 or choix > 4:
-        print("Il faut un nombre entre 1 et 4.")
-        choix = int(input("Choix: "))
+        print("[Jeu] > Il faut un nombre entre 1 et 4.")
+        choix = int(input("[Joueur] > Choix: "))
 
     return choix
 
@@ -56,11 +56,11 @@ def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
         joueur = equipe[i]
         print("{}. {}, ({}) - {}".format(i+1, joueur['nom'], joueur['profession'], joueur['role']))
 
-    choix = int(input("Choix: "))
+    choix = int(input("[Joueur] > Votre choix: "))
 
     while choix <= 0 or choix > 4:
-        print("Il faut un nombre entre 1 et {}.".format(len(equipe)))
-        choix = int(input("Choix: "))
+        print("[Jeu] > Il faut un nombre entre 1 et {}.".format(len(equipe)))
+        choix = int(input("[Joueur] > Votre choix: "))
 
     return choix
 
