@@ -22,9 +22,20 @@ def epreuve_math_factorielle():
         print("Aïe, mauvaise réponse ! La réponse correcte était {}.".format(factorielle(n)))
         return False
 
+# [3.1.2] Fonction : résolution d'équation linéaire
+def resoudre_equation_lineaire() -> tuple(int, int, int):
+    a = random.randint(1, 10)
+    b = random.randint(1, 10)
+    resultat = -b / a
+    return a, b, resultat
+
+def epreuve_math_equation() -> bool:
+    a, b, resultat = resoudre_equation_lineaire()
+
+
 
 # [3.1.3] Fonction : vérifier si un nombre est premier
-def est_premier(n):
+def est_premier(n) -> bool:
     if n <= 1:
         return False
     for i in range(2, int(n**0.5) + 1):
@@ -33,13 +44,13 @@ def est_premier(n):
     return True
 
 # [3.1.3] Fonction : trouver le premier nombre premier supérieur ou égal à n
-def premier_plus_proche(n):
+def premier_plus_proche(n) -> int:
     while not est_premier(n):
         n += 1
     return n
 
 # [3.1.3] Fonction : épreuve mathématique des nombres premiers
-def epreuve_math_premier():
+def epreuve_math_premier() -> int:
     n = random.randint(10, 20)
     print("Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
 
@@ -56,7 +67,7 @@ def epreuve_math_premier():
 
 
 # [3.1.4] Fonction : épreuve de la roulette mathématique
-def epreuve_roulette_mathematique():
+def epreuve_roulette_mathematique() -> bool:
     nombres = []
     for i in range(5):
         nombre = random.randint(1, 20)
@@ -91,7 +102,7 @@ def epreuve_roulette_mathematique():
 
 
 # [3.1.5] Fonction : sélectionne et exécute une épreuve aléatoire
-def epreuve_math():
+def epreuve_math() -> bool:
     epreuves = [
         epreuve_math_factorielle,
         epreuve_math_premier,
