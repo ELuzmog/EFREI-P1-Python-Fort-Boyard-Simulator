@@ -36,7 +36,7 @@ def composer_equipe() -> list[dict[str, str, str, int]]:
     return equipe
     
 def menu_epreuves() -> int:
-    epreuves = ["Épreuve de Mathématiques", "Épreuve de Logique", "Épreuve de Hasard", "Enigme du Père Fouras"]
+    epreuves = ["Épreuve de Mathématiques", "Épreuve de Hasard", "Épreuve de Logique", "Enigme du Père Fouras"]
     
     print("[Jeu] > Veuillez choisir une épreuve parmi ceux qui sont proposées (1, 2, 3 ou 4) : ")
 
