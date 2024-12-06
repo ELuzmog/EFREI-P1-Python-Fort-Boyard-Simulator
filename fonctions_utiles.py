@@ -36,18 +36,18 @@ def composer_equipe() -> list[dict[str, str, str, int]]:
     return equipe
     
 def menu_epreuves() -> int:
-    epreuves = ["Épreuve de Mathématiques", "Épreuve de Logique", "Épreuve de hasard", "Enigme du Père Fouras"]
+    epreuves = ["Épreuve de Mathématiques", "Épreuve de Logique", "Épreuve de Hasard", "Enigme du Père Fouras"]
     
-    print("[Jeu] > Veuillez choisir une épreuve parmi ceux qui sont proposées :")
+    print("[Jeu] > Veuillez choisir une épreuve parmi ceux qui sont proposées (1, 2, 3 ou 4) : ")
 
     for i in range(len(epreuves)):
         print("{}. {}".format(i+1, epreuves[i]))
 
-    choix = int(input("[Joueur] > Votre choix: "))
+    choix = int(input("[Joueur] > Votre choix : "))
 
     while choix <= 0 or choix > 4:
         print("[Jeu] > Il faut un nombre entre 1 et 4.")
-        choix = int(input("[Joueur] > Choix: "))
+        choix = int(input("[Joueur] > Votre choix : "))
 
     return choix
 
