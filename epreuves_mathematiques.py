@@ -22,22 +22,6 @@ def epreuve_math_factorielle() -> bool:
         print("Aïe, mauvaise réponse ! La réponse correcte était {}.".format(factorielle(n)))
         return False
 
-# EN COURS [3.1.2] Fonction : résolution d'équation linéaire
-def resoudre_equation_lineaire() -> (int, int, int):
-    a = random.randint(1, 10)
-    b = random.randint(1, 10)
-    solution = -b / a
-    return a, b, solution
-
-def epreuve_math_equation() -> bool:
-    a, b, solution = resoudre_equation_lineaire()
-
-    print("Êtes-vous prêt ? C'est l'heure pour une épreuve de Mathématiques ! Résolvez l'équation {]x + {} = 0".format(a,b))
-
-    reponse = int(input("Merci d'entrez votre réponse !"))
-
-    verifier = True
-
 # [3.1.3] Fonction : vérifier si un nombre est premier
 def est_premier(n) -> bool:
     if n <= 1:
