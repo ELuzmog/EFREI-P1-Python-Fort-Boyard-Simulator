@@ -23,7 +23,7 @@ def epreuve_math_factorielle() -> bool:
         return False
 
 # [3.1.2] Fonction : résolution d'équation linéaire
-def resoudre_equation_lineaire() -> tuple(int, int, int):
+def resoudre_equation_lineaire() -> (int, int, int):
     a = random.randint(1, 10)
     b = random.randint(1, 10)
     resultat = -b / a
