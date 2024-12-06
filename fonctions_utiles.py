@@ -1,15 +1,15 @@
 def introduction():
-    print("BIENVENUE")
+    print("BIENVENUE AU FORT BOYARD !")
 
-    print("Le joueur doit accomplir des épreuves pour gagner des clés et déverrouiller la salle du trésor.")
-    print("L'objectif est de ramasser trois clés pour accéder à la salle du trésor.")
+    print("[Jeu] > Le joueur doit accomplir des épreuves pour gagner des clés et déverrouiller la salle du trésor.")
+    print("[Jeu] > L'objectif est de ramasser trois clés pour accéder à la salle du trésor.")
 
 def composer_equipe() -> list[dict[str, str, str, int]]:
-    nombre_joueur = int(input("Combien de joueurs souhaitez-vous avoir ? "))
+    nombre_joueur = int(input("[Joueur] > Combien de joueurs souhaitez-vous avoir ? "))
 
     while nombre_joueur > 3 or nombre_joueur <= 0:
-        print("Le nombre de joueurs doit être inférieur à 3 et supérieur à 0")
-        nombre_joueur = int(input("Combien de joueurs souhaitez-vous avoir ? "))
+        print("[Jeu] > Le nombre de joueurs doit être inférieur à 3 et supérieur à 0")
+        nombre_joueur = int(input("[Joueur] > Combien de joueurs souhaitez-vous avoir ? "))
     
     equipe = []
     leader = False # Pas encore de leader assigné
