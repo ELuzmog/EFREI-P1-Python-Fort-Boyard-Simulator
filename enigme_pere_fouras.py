@@ -1,19 +1,37 @@
+"""
+Fort Boyard Simulator
+Joseph PHAM & Calixte MANSION
+Fonctions pour les énigmes du père Fouras
+"""
+
 from json import load
 from random import choice
 
+"""
+Paramètres:
+    fichiers (str): Chemin relatif du fichier
+Renvois:
+    contenu (list[dict[str, str, str, str]]): Ensemble des émissions avec les énigmes du père Fouras
+"""
 def charger_enigmes(fichier: str):
-    with open(fichier, encoding="utf-8") as f:
+    with open(fichier, "r", encoding="utf-8") as f:
         contenu = load(f)
         contenu = list(contenu)
 
         return contenu
 
+"""
+Paramètres:
+    Aucun : Le fichier génère une énigme du père Fouras
+Renvois:
+    (bool): Si le joueur a réussi l'épreuve
+"""
 def enigme_pere_fouras() -> bool:
     enigmes = charger_enigmes("data/enigmesPF.json")
     enigme = choice(enigmes)
     tentatives = 3
 
-    print(enigme["question"])
+    print("Voici la question:\n{}".format(enigme["question"]))
 
     while tentatives > 0:
         reponse_utilisateur = input("Votre réponse : ")
