@@ -37,4 +37,4 @@ def salle_De_Tresor():
         if reponse_correcte:
             print("[Gardien] > Bravo, vous avez réussi les épreuves redoutables du Fort Boyard !")
         else:
-            print("[Gardien] > Dommage, vous avez échoué. Peut-être, vous aurez plus de chance la prochaine fois...")
+            print("[Gardien] > Dommage, vous avez échoué... Peut-être, vous aurez plus de chance la prochaine fois...")
