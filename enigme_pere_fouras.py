@@ -31,21 +31,21 @@ def enigme_pere_fouras() -> bool:
     enigme = choice(enigmes)
     tentatives = 3
 
-    print("Voici la question:\n{}".format(enigme["question"]))
+    print("[Père Fouras] > Bienvenue dans ma mythique épreuve ! Voici la question:\n{}".format(enigme["question"]))
 
     while tentatives > 0:
-        reponse_utilisateur = input("Votre réponse : ")
+        reponse_utilisateur = input("[Joueur] > Votre réponse : ")
         reponse_utilisateur = reponse_utilisateur.lower()
 
         if reponse_utilisateur == enigme["reponse"].lower():
-            print("C'est bien ça, bravo ! Voici la clé")
+            print("[Père Fouras] > Vous avez trouvé la bonne réponse ! Je vous accorde une seule et unique clé pour cette fois...")
             return True
         
         tentatives -= 1
 
         if tentatives > 0:
-            print("La réponse est fausse, il vous reste {} tentative(s).".format(tentatives))
+            print("[Père Fouras] > *Alea jecta est* Aïe, aïe, aïe... Votre réponse est fausse ! Attention, il vous reste seulement {} tentative(s).".format(tentatives))
         else:
-            print("La réponse est fausse, il vous reste aucune tentative, vous avez donc échoué à l'énigme.")
-            print("La solution était : {}".format(enigme["reponse"]))
+            print("[Père Fouras] > *Dura lex sed lex* Votre réponse est encore fausse ! Il ne vous reste plus aucune tentative, vous avez donc échoué à mon énigme...")
+            print("[Père Fouras] > La solution à mon énigme était : {}".format(enigme["reponse"]))
             return False
