@@ -5,7 +5,6 @@ import random
 
 # suiv(joueur) : La fonction prend en paramètre l'indice d'un joueur actuel (0 ou 1) et renvoie l'indice du joueur suivant, soit 0 ou 1.
 def suiv(joueur):
-    """Renvoie l'indice du joueur suivant (0 ou 1) avec une boucle."""
     joueurs = [0, 1]  # Liste des joueurs
     for j in joueurs:
         if j != joueur:
