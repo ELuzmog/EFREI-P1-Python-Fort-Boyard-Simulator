@@ -115,5 +115,3 @@ def jeu_bataille_navale():
         print("Dommage c'est perdu")
         return False
 
-
-jeu_bataille_navale()
