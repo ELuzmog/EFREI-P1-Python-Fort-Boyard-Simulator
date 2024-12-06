@@ -2,7 +2,7 @@ import random
 
 
 # [3.2.1] Fonction : bonneteau
-def bonneteau():
+def bonneteau() -> bool:
     bonneteaux = ['A', 'B', 'C']
     essais_max = 2
 
@@ -33,7 +33,7 @@ def bonneteau():
 
 
 # [3.2.2] Fonction : lancé des dés
-def jeu_lance_des():
+def jeu_lance_des() -> bool:
     essais_max = 3
     print("Bienvenue au jeu du lancer de dés ! On croise les doigts pour que vous ne gagniez pas...")
     print("Le premier à obtenir un 6 remporte la partie. Vous avez {} essais en tout.\n".format(essais_max))
@@ -63,7 +63,7 @@ def jeu_lance_des():
 
 
 # [3.2.3] Fonction : sélection aléatoire d'une épreuve
-def epreuve_hasard():
+def epreuve_hasard() -> bool:
 
     epreuves = [
         bonneteau,
