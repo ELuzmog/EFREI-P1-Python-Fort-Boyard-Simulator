@@ -76,12 +76,12 @@ def gagne(grille_tirs_joueur: list[list[str]]):
 
 # jeu_bataille_navale() : Cette fonction gère le déroulement complet du jeu de bataille navale.
 def jeu_bataille_navale():
-    print("JEU DE LA BATAILLE NAVALE")
-    print("Vous devez placer 2 beateaux chacun, et éliminer les bateaux adverses")
+    print("[Gardien] > Bienvenue dans l'incroyable jeu de la bataille navale !")
+    print("[Jeu] > Vous devez placer 2 beateaux chacun, et éliminer les bateaux adverses afin de gagner.")
 
     grille_joueur = init()
 
-    affiche_grille(grille_joueur, "Voici votre grille")
+    affiche_grille(grille_joueur, "[Jeu] > Voici votre grille : ")
 
     grille_maitre = grille_vide()
     premier_bateau_maitre = (randint(0, 2), randint(0, 2))
@@ -109,8 +109,8 @@ def jeu_bataille_navale():
         joueur_actuel = suiv(joueur_actuel) 
 
     if gagne(grille_tirs_joueur):
-        print("Bravo, vous avez gagné !")
+        print("[Gardien] > Bravo, vous avez remporté cette magnifique bataille navale !")
         return True
     else:
-        print("Dommage c'est perdu")
+        print("[Gardien] > Aïe, vous avez perdu, une prochaine fois peut-être... ?")
         return False
