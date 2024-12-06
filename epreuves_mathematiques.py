@@ -11,15 +11,15 @@ def factorielle(n) -> bool:
 # [3.1.1] Fonction : épreuve mathématique de la factorielle
 def epreuve_math_factorielle() -> bool:
     n = random.randint(1, 10)
-    print("Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
+    print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
 
     reponse = int(input("Votre réponse est : "))
 
     if reponse == factorielle(n):
-        print("Bonne réponse ! Vous remportez une clé.")
+        print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
         return True
     else:
-        print("Aïe, mauvaise réponse ! La réponse correcte était {}.".format(factorielle(n)))
+        print("[Gardien] > Aïe, mauvaise réponse ! La réponse correcte était {}.".format(factorielle(n)))
         return False
 
 # [3.1.3] Fonction : vérifier si un nombre est premier
@@ -40,17 +40,17 @@ def premier_plus_proche(n) -> int:
 # [3.1.3] Fonction : épreuve mathématique des nombres premiers
 def epreuve_math_premier() -> int:
     n = random.randint(10, 20)
-    print("Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
+    print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
 
-    reponse = int(input("Votre réponse : "))
+    reponse = int(input("[Joueur] > Votre réponse : "))
 
     solution = premier_plus_proche(n)
 
     if reponse == solution:
-        print("Bonne réponse ! Vous remportez une clé.")
+        print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
         return True
     else:
-        print("Aïe, mauvaise réponse ! La réponse correcte était {}.".format(solution))
+        print("[Gardien] > Aïe, mauvaise réponse ! La réponse correcte était {}.".format(solution))
         return False
 
 
@@ -76,16 +76,16 @@ def epreuve_roulette_mathematique() -> bool:
         for n in nombres:
             resultat *= n
 
-    print("Nombres sur la roulette :", nombres)
-    print("Calculez le résultat en combinant ces nombres avec une {}.".format(operation))
+    print("[Jeu] > Nombres sur la roulette :", nombres)
+    print("[Gardien] > Calculez le résultat en combinant ces nombres avec une {}.".format(operation))
 
-    reponse = int(input("Votre réponse : "))
+    reponse = int(input("[Joueur] > Votre réponse : "))
 
     if reponse == resultat:
-        print("Bonne réponse ! Vous remportez une clé.")
+        print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
         return True
     else:
-        print("Aïe, mauvaise réponse ! La réponse correcte était {}.".format(resultat))
+        print("[Gardien] > Aïe, mauvaise réponse ! La réponse correcte était {}.".format(resultat))
         return False
 
 
