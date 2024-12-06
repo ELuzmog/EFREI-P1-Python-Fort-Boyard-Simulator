@@ -63,7 +63,7 @@ def jeu_lance_des() -> bool:
 
 
 # [3.2.3] Fonction : sélection aléatoire d'une épreuve
-def epreuve_hasard() -> bool:
+def epreuves_hasard() -> bool:
 
     epreuves = [
         bonneteau,
