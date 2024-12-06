@@ -2,14 +2,14 @@ import random
 
 
 # [3.1.1] Fonction : calcule la factorielle de n
-def factorielle(n):
+def factorielle(n) -> bool:
     resultat = 1
     for i in range(1, n + 1):
         resultat *= i
     return resultat
 
 # [3.1.1] Fonction : épreuve mathématique de la factorielle
-def epreuve_math_factorielle():
+def epreuve_math_factorielle() -> bool:
     n = random.randint(1, 10)
     print("Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
 
