@@ -14,7 +14,7 @@ def salle_De_Tresor():
 
         for i in range(3):
             if i == 2:
-                print(f"et {indices[i]}.")
+                print("et {}.".format(indices[i]))
             else:
                 print(indices[i], end=", ")
 
@@ -22,19 +22,19 @@ def salle_De_Tresor():
         reponse_correcte = False
 
         while reponse_correcte == False and essais > 0:
-            reponse_utilisateur = input("Votre réponse : ")
+            reponse_utilisateur = input("[Joueur] > Votre réponse : ")
 
             if reponse_utilisateur == mot_code:
                 reponse_correcte = True
             else:
                 essais -= 1
                 if essais > 0:
-                    print("Ce n'est pas ça... Il vous reste", essais, "essai(s).")
-                    print("Voici un autre indice : ", indices[5-essais])
+                    print("[Gardien] > Ce n'est pas tout à fait juste... Il vous reste seulement", essais, "essai(s).")
+                    print("[Gardien] > Comme vous êtes faibles d'esprit, voici un autre indice : ", indices[5-essais])
                 else:
-                    print("Perdu... Vous n'avez plus aucun essai. Le mot était" + mot_code)
+                    print("[Gardien] > C'est la douche froide... Vous avez perdu car vous n'avez plus aucun essai. Le mot était : " + mot_code)
 
         if reponse_correcte:
-            print("Bravo, vous avez trouvé le mot-code !")
+            print("[Gardien] > Bravo, vous avez réussi les épreuves redoutables du Fort Boyard !")
         else:
-            print("Dommage, vous avez échoué.")
+            print("[Gardien] > Dommage, vous avez échoué. Peut-être, vous aurez plus de chance la prochaine fois...")
