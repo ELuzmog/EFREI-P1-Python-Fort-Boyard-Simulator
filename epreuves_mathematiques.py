@@ -13,7 +13,7 @@ def epreuve_math_factorielle() -> bool:
     n = random.randint(1, 10)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
 
-    reponse = int(input("Votre réponse est : "))
+    reponse = int(input("[Joueur] > Votre réponse est : "))
 
     if reponse == factorielle(n):
         print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
