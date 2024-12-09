@@ -16,16 +16,17 @@ def bonneteau() -> bool:
         print("[Jeu] > Tentative {}/{}".format(essai, essais_max))
         choix = input("[Joueur] > Choisissez un bonneteau parmi {} : ".format(bonneteaux)).upper()
 
-        if choix in bonneteaux:
+        if not choix or choix not in bonneteaux:
+            print("[Jeu] > Votre choix est invalide. Veuillez choisir entre A, B ou C.")
+            print("[Jeu] > Il vous reste {} tentative(s).\n".format(essais_max - essai))
+        else:
             if choix == bonneteau_avec_cle:
                 print("[Gardien] > Bien joué ! Vous avez trouvé la clé sous le bonneteau. (Je dirais que vous n'avez eu que de la chance...)")
                 return True
             else:
                 print("[Gardien] > Dommage ! La clé n'était pas sous ce bonneteau...")
-        else:
-            print("[Jeu] > Votre choix est invalide. Veuillez choisir entre A, B ou C.")
 
-        print("[Jeu] > Il vous reste {} tentative(s).\n".format(essais_max - essai))
+            print("[Jeu] > Il vous reste {} tentative(s).\n".format(essais_max - essai))
 
     print("[Gardien] > Vous avez utilisé tous vos essais. Vous avez perdu ! La prochaine fois sera sans doute la bonne...")
     print("[Jeu] > La clé était sous le bonneteau {}.".format(bonneteau_avec_cle))
