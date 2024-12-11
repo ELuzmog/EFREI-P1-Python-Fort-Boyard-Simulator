@@ -43,11 +43,11 @@ def menu_epreuves() -> int:
     for i in range(len(epreuves)):
         print("{}. {}".format(i+1, epreuves[i]))
 
-    choix = int(input("[Joueur] > Votre choix : "))
+    choix = int(input("[Joueur] > Votre choix d'épreuve : "))
 
     while choix <= 0 or choix > 4:
         print("[Jeu] > Il faut un nombre entre 1 et 4.")
-        choix = int(input("[Joueur] > Votre choix : "))
+        choix = int(input("[Joueur] > Votre choix d'épreuve : "))
 
     return choix
 
@@ -56,11 +56,12 @@ def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
         joueur = equipe[i]
         print("{}. {}, ({}) - {}".format(i+1, joueur['nom'], joueur['profession'], joueur['role']))
 
-    choix = int(input("[Joueur] > Votre choix: "))
+    print("[Gardien] > Quel joueur souhaitez-vous envoyer ?")
+    choix = int(input("[Joueur] > Votre choix de joueur : "))
 
     while choix <= 0 or choix > 4:
         print("[Jeu] > Il faut un nombre entre 1 et {}.".format(len(equipe)))
-        choix = int(input("[Joueur] > Votre choix: "))
+        choix = int(input("[Joueur] > Votre choix de joueur: "))
 
     return choix
 
