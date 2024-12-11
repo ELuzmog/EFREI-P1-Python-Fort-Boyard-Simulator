@@ -13,9 +13,9 @@ Ce projet est une simulation inspirée de l'émission "Fort Boyard", où les jou
 ### Fonctionnalités Principales :
 - Épreuves Mathématiques : Epreuve de la Factorielle, Epreuve des Nombres Premiers, Epreuve de la Roulette Mathématique & Fonction pour la sélection aléatoire d'une épreuve
 - Épreuves de Hasard : Bonneteau, Lancer de dés & Fonction pour la sélection aléatoire d'une épreuve 
-- Épreuves Logiques :
-- Énigmes du Père Fouras :
-- Épreuve Finale :
+- Épreuves Logiques : Jeu de bataille navale
+- Énigmes du Père Fouras
+- Épreuve Finale
 
 ### Fonctionnalités Principales :
 - Langage : Python 3.12
