@@ -1,4 +1,4 @@
-import random
+from random import randint, choice
 
 
 # [3.1.1] Fonction : calcule la factorielle de n
@@ -10,7 +10,7 @@ def factorielle(n) -> bool:
 
 # [3.1.1] Fonction : épreuve mathématique de la factorielle
 def epreuve_math_factorielle() -> bool:
-    n = random.randint(1, 10)
+    n = randint(1, 10)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
 
     reponse = int(input("[Joueur] > Votre réponse est : "))
@@ -39,7 +39,7 @@ def premier_plus_proche(n) -> int:
 
 # [3.1.3] Fonction : épreuve mathématique des nombres premiers
 def epreuve_math_premier() -> int:
-    n = random.randint(10, 20)
+    n = randint(10, 20)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
 
     reponse = int(input("[Joueur] > Votre réponse : "))
@@ -58,10 +58,10 @@ def epreuve_math_premier() -> int:
 def epreuve_roulette_mathematique() -> bool:
     nombres = []
     for i in range(5):
-        nombre = random.randint(1, 20)
+        nombre = randint(1, 20)
         nombres.append(nombre)
 
-    operation = random.choice(["addition", "soustraction", "multiplication"])
+    operation = choice(["addition", "soustraction", "multiplication"])
 
     if operation == "addition":
         resultat = 0
@@ -97,7 +97,7 @@ def epreuve_math() -> bool:
         epreuve_roulette_mathematique
     ]
 
-    epreuve = random.choice(epreuves)
+    epreuve = choice(epreuves)
     resultat = epreuve()
 
     return resultat
