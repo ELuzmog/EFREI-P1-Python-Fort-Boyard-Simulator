@@ -18,7 +18,9 @@ Renvois :
     resultat (int) : La valeur de la factorielle de n
 """
 def factorielle(n) -> bool:
+    # Initialisation du résultat à 1
     resultat = 1
+    # Boucle pour multiplier chaque entier de 1 à n
     for i in range(1, n + 1):
         resultat *= i
     return resultat
@@ -34,11 +36,14 @@ Renvois :
     (bool) : True si le joueur a répondu correctement, False sinon
 """
 def epreuve_math_factorielle() -> bool:
+    # Génère un nombre aléatoire entre 1 et 10
     n = randint(1, 10)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
 
+    # Demande la réponse au joueur
     reponse = int(input("[Joueur] > Votre réponse est : "))
 
+    # Vérifie si la réponse est correcte
     if reponse == factorielle(n):
         print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
         return True
@@ -58,8 +63,10 @@ Renvois :
     (bool) : True si n est premier, False sinon.
 """
 def est_premier(n) -> bool:
+    # Un nombre inférieur ou égal à 1 n'est pas premier
     if n <= 1:
         return False
+    # Vérifie si n est divisible par un entier de 2 à racine carrée de n
     for i in range(2, int(n**0.5) + 1):
         if n % i == 0:
             return False
@@ -76,6 +83,7 @@ Renvois :
     (int) : Le premier nombre premier supérieur ou égal à n
 """
 def premier_plus_proche(n) -> int:
+    # Incrémente n jusqu'à ce qu'un nombre premier soit trouvé
     while not est_premier(n):
         n += 1
     return n
@@ -91,13 +99,17 @@ Renvois :
     (bool) : True si le joueur a répondu correctement, False sinon
 """
 def epreuve_math_premier() -> int:
+    # Génère un nombre aléatoire entre 10 et 20
     n = randint(10, 20)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
 
+    # Demande la réponse au joueur
     reponse = int(input("[Joueur] > Votre réponse : "))
 
+    # Calcule la solution correcte
     solution = premier_plus_proche(n)
 
+    # Vérifie si la réponse est correcte
     if reponse == solution:
         print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
         return True
@@ -116,13 +128,16 @@ Renvois :
     (bool) : True si le joueur a répondu correctement, False sinon
 """
 def epreuve_roulette_mathematique() -> bool:
+    # Génère 5 nombres aléatoires entre 1 et 20
     nombres = []
     for i in range(5):
         nombre = randint(1, 20)
         nombres.append(nombre)
 
+    # Choisit une opération aléatoire
     operation = choice(["addition", "soustraction", "multiplication"])
 
+    # Effectue le calcul selon l'opération choisie
     if operation == "addition":
         resultat = 0
         for n in nombres:
@@ -139,8 +154,10 @@ def epreuve_roulette_mathematique() -> bool:
     print("[Jeu] > Nombres sur la roulette :", nombres)
     print("[Gardien] > Calculez le résultat en combinant ces nombres avec une {}.".format(operation))
 
+    # Demande la réponse au joueur
     reponse = int(input("[Joueur] > Votre réponse : "))
 
+    # Vérifie si la réponse est correcte
     if reponse == resultat:
         print("[Gardien] > Bonne réponse ! Vous remportez une clé.")
         return True
@@ -159,13 +176,16 @@ Renvois :
     (bool) : Résultat de l'épreuve sélectionnée
 """
 def epreuve_math() -> bool:
+    # Liste des épreuves mathématiques
     epreuves = [
         epreuve_math_factorielle,
         epreuve_math_premier,
         epreuve_roulette_mathematique
     ]
 
+    # Sélectionne une épreuve aléatoire
     epreuve = choice(epreuves)
+    # Exécute l'épreuve sélectionnée
     resultat = epreuve()
 
     return resultat
