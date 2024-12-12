@@ -4,13 +4,18 @@ Joseph PHAM & Calixte MANSION
 Gestion des énigmes du père Fouras
 """
 
+
 from random import randint, choice
+
 
 """
 [3.1.1] Fonction : calcule la factorielle de n
 
 Paramètres :
+    n (int) : Le nombre dont on souhaite calculer la factorielle
 
+Renvois :
+    resultat (int) : La valeur de la factorielle de n
 """
 def factorielle(n) -> bool:
     resultat = 1
@@ -18,11 +23,15 @@ def factorielle(n) -> bool:
         resultat *= i
     return resultat
 
+
 """
-# [3.1.1] Fonction : épreuve mathématique de la factorielle
+[3.1.1] Fonction : épreuve mathématique de la factorielle
 
 Paramètres :
+    Aucun
 
+Renvois :
+    (bool) : True si le joueur a répondu correctement, False sinon
 """
 def epreuve_math_factorielle() -> bool:
     n = randint(1, 10)
@@ -37,11 +46,16 @@ def epreuve_math_factorielle() -> bool:
         print("[Gardien] > Aïe, mauvaise réponse ! La réponse correcte était {}.".format(factorielle(n)))
         return False
 
+
+
 """
-# [3.1.3] Fonction : vérifier si un nombre est premier
+[3.1.3] Fonction : vérifier si un nombre est premier
 
 Paramètres :
+    n (int) : Le nombre à vérifier
 
+Renvois :
+    (bool) : True si n est premier, False sinon.
 """
 def est_premier(n) -> bool:
     if n <= 1:
@@ -51,22 +65,30 @@ def est_premier(n) -> bool:
             return False
     return True
 
+
 """
 [3.1.3] Fonction : trouver le premier nombre premier supérieur ou égal à n
 
 Paramètres :
+    n (int) : Le nombre de départ
 
+Renvois :
+    (int) : Le premier nombre premier supérieur ou égal à n
 """
 def premier_plus_proche(n) -> int:
     while not est_premier(n):
         n += 1
     return n
 
+
 """
-# [3.1.3] Fonction : épreuve mathématique des nombres premiers
+[3.1.3] Fonction : épreuve mathématique des nombres premiers
 
 Paramètres :
+    Aucun
 
+Renvois :
+    (bool) : True si le joueur a répondu correctement, False sinon
 """
 def epreuve_math_premier() -> int:
     n = randint(10, 20)
@@ -83,11 +105,15 @@ def epreuve_math_premier() -> int:
         print("[Gardien] > Aïe, mauvaise réponse ! La réponse correcte était {}.".format(solution))
         return False
 
+
 """
-# [3.1.4] Fonction : épreuve de la roulette mathématique
+[3.1.4] Fonction : épreuve de la roulette mathématique
 
 Paramètres :
+    Aucun
 
+Renvois :
+    (bool) : True si le joueur a répondu correctement, False sinon
 """
 def epreuve_roulette_mathematique() -> bool:
     nombres = []
@@ -122,11 +148,15 @@ def epreuve_roulette_mathematique() -> bool:
         print("[Gardien] > Aïe, mauvaise réponse ! La réponse correcte était {}.".format(resultat))
         return False
 
+
 """
-# [3.1.5] Fonction : sélectionne et exécute une épreuve aléatoire
+[3.1.5] Fonction : sélectionne et exécute une épreuve aléatoire
 
 Paramètres :
+    Aucun
 
+Renvois :
+    (bool) : Résultat de l'épreuve sélectionnée
 """
 def epreuve_math() -> bool:
     epreuves = [
