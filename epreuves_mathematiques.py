@@ -1,7 +1,7 @@
 """
 Fort Boyard Simulator
 Joseph PHAM & Calixte MANSION
-Gestion des énigmes du père Fouras
+Gestion des épreuves mathématiques
 """
 
 
