@@ -61,10 +61,13 @@ Création et Développement de la partie epreuves_hasard.py ;
 Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale ;
 
 - 03/12/2024 :
-Développement et Concrétisation de la partie fonction_utiles.py, epreuve_finale.py, main.py
+Développement et Concrétisation de la partie fonction_utiles.py, epreuve_finale.py, main.py ;
 
 - 04/12/2024 :
-Première version de main.py sans l'épreuve logique, update de tous les fichiers pour mettre les chaînes de caractères en .format()
+Première version de main.py sans l'épreuve logique, update de tous les fichiers pour mettre les chaînes de caractères en .format() ;
+
+- 12/12/2024 :
+Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code ;
 
 ### Répartition des Tâches :
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;
