@@ -50,7 +50,7 @@ def enigme_pere_fouras() -> bool:
             print("C'est bien ça, bravo ! Voici la clé")
             return True
 
-        # Décrémente le nombre de tentatives resntantes
+        # Décrémente le nombre de tentatives restantes
         tentatives -= 1
 
         # S'il reste des tentatives, recommencer; sinon, renvoie False
