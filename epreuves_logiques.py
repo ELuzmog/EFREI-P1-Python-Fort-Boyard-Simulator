@@ -1,16 +1,58 @@
+"""
+Fort Boyard Simulator
+Joseph PHAM & Calixte MANSION
+Gestion des épreuves logiques
+"""
+
+
 from random import randint
 
-# [3.3.3] Jeu de bataille navale (Élevée)
 
-# suiv(joueur) : La fonction prend en paramètre l'indice d'un joueur actuel (0 ou 1) et renvoie l'indice du joueur suivant, soit 0 ou 1.
+"""
+[3.3.3] Fonction : détermination du joueur suivant
+
+Paramètres :
+    joueur (int) : L'indice du joueur actuel (0 ou 1)
+
+Renvois :
+    (int) : L'indice du joueur suivant (0 ou 1)
+
+Description :
+    La fonction prend en paramètre l'indice d'un joueur actuel (0 ou 1) et renvoie l'indice du joueur suivant, soit 0 ou 1.
+"""
 def suiv(joueur: int) -> int:
     return (joueur + 1) % 2
 
-# grille_vide() : La fonction génère et retourne une grille vide sous forme de liste 2D de taille 3x3. Chaque case de la grille est initialisée avec un espace vide (" ").
+
+"""
+[3.3.3] Fonction : génère une grille vide
+
+Paramètres :
+    Aucun
+
+Renvois :
+    (list[list[str]]) : Une grille 3x3 initialisée avec des espaces vides
+
+Description :
+    La fonction génère et retourne une grille vide sous forme de liste 2D de taille 3x3. Chaque case de la grille est initialisée avec un espace vide (" ").
+"""
 def grille_vide() -> list[list[str]]:
     return [[" " for _ in range(3)] for _ in range(3)]
 
-# affiche_grille(grille, message) : La fonction prend en paramètres une grille (liste 2D) et une chaîne de caractères représentant un message.
+
+"""
+[3.3.3] Fonction : affiche une grille avec un message
+
+Paramètres :
+    grille (list[list[str]]) : La grille à afficher
+    message (str) : Le message à afficher avant la grille
+
+Renvois :
+    Aucun
+
+Description :
+    La fonction prend en paramètres une grille (liste 2D) et une chaîne de caractères représentant un message.
+"""
 def affiche_grille(grille: list[list[str]], message: str):
     print(message)
 
@@ -22,14 +64,38 @@ def affiche_grille(grille: list[list[str]], message: str):
         print()
     print("-------")
 
-# demande_position(): La fonction demande à l'utilisateur de saisir une position valide sur la grille.
+
+"""
+[3.3.3] Fonction : demande une position au joueur
+
+Paramètres :
+    Aucun
+
+Renvois :
+    (tuple[int, int]) : Les coordonnées de la position choisie par le joueur (ligne, colonne)
+
+Description :
+    La fonction demande à l'utilisateur de saisir une position valide sur la grille.
+"""
 def demande_position() -> (int, int):
     position_joueur1 = input("Entrez la position (ligne,colonne) entre 1 et 3 (ex: 1,2) :")
     ligne = int(position_joueur1[0])
     colonne = int(position_joueur1[2])
     return (ligne-1, colonne-1) # Pour correspondre avec l'indexation des listes
 
-# init() : La fonction crée une grille vide pour les bateaux d'un joueur. Elle demande à l'utilisateur de saisir la position des bateaux sous la forme ligne, colonne. Si la position est valide et libre, un bateau est placé à cette case en y mettant la lettre 'B'. L'utilisateur doit placer deux bateaux. La fonction retourne la grille du joueur avec les deux bateaux placés.
+
+"""
+[3.3.3] Fonction : initialise la grille avec des bateaux
+
+Paramètres :
+    Aucun
+
+Renvois :
+    (list[list[str]]) : Une grille 3x3 avec deux bateaux placés
+
+Description :
+    La fonction crée une grille vide pour les bateaux d'un joueur. Elle demande à l'utilisateur de saisir la position des bateaux sous la forme ligne, colonne. Si la position est valide et libre, un bateau est placé à cette case en y mettant la lettre 'B'. L'utilisateur doit placer deux bateaux. La fonction retourne la grille du joueur avec les deux bateaux placés.
+"""
 def init():
     grille = grille_vide()
 
@@ -44,6 +110,21 @@ def init():
 
     return grille
 
+
+"""
+[3.3.3] Fonction : gestion d'un tour de jeu
+
+Paramètres :
+    joueur (int) : L'indice du joueur actuel (0 pour le joueur humain, 1 pour le maître du jeu)
+    grille_tirs_joueur (list[list[str]]) : La grille des tirs du joueur actuel
+    grille_adversaire (list[list[str]]) : La grille des bateaux de l'adversaire
+
+Renvois :
+    Aucun
+
+Description :
+    Cette fonction gère un tour de jeu, où un joueur ou le maître du jeu effectue un tir.
+"""
 def tour(joueur: int, grille_tirs_joueur: list[list[str]], grille_adversaire: list[list[str]]):
     if (joueur == 0):
         ligne, colonne = demande_position()
@@ -63,7 +144,18 @@ def tour(joueur: int, grille_tirs_joueur: list[list[str]], grille_adversaire: li
             grille_tirs_joueur[ligne][colonne] = "."
 
 
-# gagne(grille_tirs_joueur) : La fonction prend en paramètre la grille des tirs du joueur.
+"""
+[3.3.3] Fonction : vérifie si le joueur a gagné
+
+Paramètres :
+    grille_tirs_joueur (list[list[str]]) : La grille des tirs du joueur
+
+Renvois :
+    (bool) : True si tous les bateaux adverses ont été coulés, False sinon
+
+Description :
+    La fonction vérifie si tous les bateaux de l'adversaire ont été coulés en comptant le nombre de cases marquées par 'x' sur la grille des tirs.
+"""
 def gagne(grille_tirs_joueur: list[list[str]]):
     compteur = 0
 
@@ -74,11 +166,24 @@ def gagne(grille_tirs_joueur: list[list[str]]):
     
     return compteur == 2
 
-# jeu_bataille_navale() : Cette fonction gère le déroulement complet du jeu de bataille navale.
+
+"""
+[3.3.3] Fonction : gère le déroulement complet du jeu de bataille navale
+
+Paramètres :
+    Aucun
+
+Renvois :
+    (bool) : True si le joueur humain gagne, False sinon
+
+Description :
+    La fonction gère le placement des bateaux, le déroulement des tours de jeu et détermine le gagnant.
+"""
 def jeu_bataille_navale():
     print("[Gardien] > Bienvenue dans l'incroyable jeu de la bataille navale !")
     print("[Jeu] > Vous devez placer 2 beateaux chacun, et éliminer les bateaux adverses afin de gagner.")
 
+    # Initialisation des grilles
     grille_joueur = init()
 
     affiche_grille(grille_joueur, "[Jeu] > Voici votre grille : ")
@@ -87,7 +192,7 @@ def jeu_bataille_navale():
     premier_bateau_maitre = (randint(0, 2), randint(0, 2))
     second_bateau_maitre = (randint(0, 2), randint(0, 2))
 
-    # Vérifie que les bateaux ne sont pas superposés
+    # Vérifie que les bateaux ne se chevauchent pas
     while second_bateau_maitre[0] == premier_bateau_maitre[0] or second_bateau_maitre[1] == premier_bateau_maitre[1]:
         second_bateau_maitre = (randint(0, 2), randint(0, 2))
 
@@ -101,13 +206,15 @@ def jeu_bataille_navale():
 
     joueur_actuel = 0
 
+    # Boucle principale du jeu
     while not gagne(grille_tirs_joueur) and not gagne(grille_tirs_maitre):
         if joueur_actuel == 0:
             tour(joueur_actuel, grille_tirs_joueur, grille_maitre)
         else:
             tour(joueur_actuel, grille_tirs_maitre, grille_joueur)
-        joueur_actuel = suiv(joueur_actuel) 
+        joueur_actuel = suiv(joueur_actuel)
 
+    # Vérifie le gagnant
     if gagne(grille_tirs_joueur):
         print("[Gardien] > Bravo, vous avez remporté cette magnifique bataille navale !")
         return True
