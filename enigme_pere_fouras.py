@@ -4,8 +4,10 @@ Joseph PHAM & Calixte MANSION
 Gestion des énigmes du père Fouras
 """
 
+
 from json import load
 from random import choice
+
 
 """
 [3.4] Charge les éléments présents dans le fichier renseigné et les renvoie.
@@ -22,6 +24,7 @@ def charger_enigmes(fichier: str) -> list[dict[str, str, str, str]]:
         contenu = list(contenu)
 
         return contenu
+
 
 """
 [3.4] Charge les énigmes du père Fouras et fait l'épreuve des énigmes du Père Fouras
