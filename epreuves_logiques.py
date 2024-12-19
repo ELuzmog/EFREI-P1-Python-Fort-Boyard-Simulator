@@ -78,7 +78,7 @@ Description :
     La fonction demande à l'utilisateur de saisir une position valide sur la grille.
 """
 def demande_position() -> (int, int):
-    position_joueur1 = input("Entrez la position (ligne,colonne) entre 1 et 3 (ex: 1,2) :")
+    position_joueur1 = input("[Joueur] > Entrez la position (ligne,colonne) entre 1 et 3 (ex: 1,2) : ")
     ligne = int(position_joueur1[0])
     colonne = int(position_joueur1[2])
     return (ligne-1, colonne-1) # Pour correspondre avec l'indexation des listes
@@ -103,7 +103,7 @@ def init():
         ligne, colonne = demande_position()
 
         while grille[ligne][colonne] != " ":
-            print("La case est déjà occupée par un bateau")
+            print("[Jeu] > La case est déjà occupée par un bateau")
             ligne, colonne = demande_position()
         
         grille[ligne][colonne] = "B"
