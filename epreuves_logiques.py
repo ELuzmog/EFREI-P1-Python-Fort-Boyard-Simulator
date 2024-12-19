@@ -181,7 +181,7 @@ Description :
 """
 def jeu_bataille_navale():
     print("[Gardien] > Bienvenue dans l'incroyable jeu de la bataille navale !")
-    print("[Jeu] > Vous devez placer 2 beateaux chacun, et éliminer les bateaux adverses afin de gagner.")
+    print("[Jeu] > Vous devez placer 2 bateaux chacun, et éliminer les bateaux adverses afin de gagner.")
 
     # Initialisation des grilles
     grille_joueur = init()
