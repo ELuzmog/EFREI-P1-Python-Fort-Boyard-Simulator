@@ -26,7 +26,7 @@ Description :
 """
 def salle_De_Tresor():
     # Chargement des données d'indices et du mot-code depuis le fichier JSON
-    with open("/data/indicesSalle.json", encoding="utf-8") as f:
+    with open("data/indicesSalle.json", encoding="utf-8") as f:
         jeu_tv = load(f)
         # Sélection aléatoire de l'année et de l'émission
         annee = choice(list(jeu_tv["Fort Boyard"].keys()))
