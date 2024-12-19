@@ -40,7 +40,7 @@ def enigme_pere_fouras() -> bool:
     enigme = choice(enigmes)
     tentatives = 3
 
-    print("[Père Fouras] > Bienvenue dans ma mythique épreuve ! Voici la question:\n{}".format(enigme["question"]))
+    print("[Père Fouras] > Bienvenue dans ma mythique épreuve ! Voici la question :\n{}".format(enigme["question"]))
     
     # L'utilisateur a 3 tentatives pour répondre correctement à l'énigme, la variable tentives décremente à chaque demande
     while tentatives > 0:
