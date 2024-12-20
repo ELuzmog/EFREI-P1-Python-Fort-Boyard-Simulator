@@ -30,23 +30,22 @@ def bonneteau() -> bool:
         # Choix aléatoire du bonneteau contenant la clé
         bonneteau_avec_cle = choice(bonneteaux)
 
-        # Affichage de la tentative en cours
-        print("[Jeu] > Tentative {}/{}".format(essai, essais_max))
-        choix = input("[Joueur] > Choisissez un bonneteau parmi {} : ".format(bonneteaux)).upper()
-
-        # Vérification de la validité du choix
-        if not choix or choix not in bonneteaux:
-            print("[Jeu] > Votre choix est invalide. Veuillez choisir entre A, B ou C.")
-            print("[Jeu] > Il vous reste {} tentative(s).\n".format(essais_max - essai))
-        else:
-            # Vérification si le joueur a trouvé la clé
-            if choix == bonneteau_avec_cle:
-                print("[Gardien] > Bien joué ! Vous avez trouvé la clé sous le bonneteau. (Je dirais que vous n'avez eu que de la chance...)")
-                return True
+        # Saisie sécurisée pour le choix du joueur
+        choix_valide = False
+        while not choix_valide:
+            choix = input("[Joueur] > Choisissez un bonneteau parmi {} : ".format(bonneteaux)).upper()
+            if choix in bonneteaux:
+                choix_valide = True
             else:
-                print("[Gardien] > Dommage ! La clé n'était pas sous ce bonneteau...")
+                print("[Jeu] > Votre choix est invalide. Veuillez choisir entre A, B ou C.")
 
-            print("[Jeu] > Il vous reste {} tentative(s).\n".format(essais_max - essai))
+        # Vérification si le joueur a trouvé la clé
+        if choix == bonneteau_avec_cle:
+            print("[Gardien] > Bien joué ! Vous avez trouvé la clé sous le bonneteau. (Je dirais que vous n'avez eu que de la chance...)")
+            return True
+        else:
+            print("[Gardien] > Dommage ! La clé n'était pas sous ce bonneteau.")
+            print("[Jeu] > Il vous reste {}/{} tentative(s).\n".format((essais_max - essai), essais_max))
 
     # Fin du jeu si le joueur a utilisé tous ses essais
     print("[Gardien] > Vous avez utilisé tous vos essais. Vous avez perdu ! La prochaine fois sera sans doute la bonne...")
