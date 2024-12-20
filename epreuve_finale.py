@@ -24,7 +24,7 @@ Description :
     Le joueur dispose de trois essais. Si une réponse est incorrecte, un nouvel indice est dévoilé.
     Le jeu se termine lorsque le joueur devine le mot-code ou utilise tous ses essais.
 """
-def salle_De_Tresor():
+def salle_De_Tresor() -> None:
     # Chargement des données d'indices et du mot-code depuis le fichier JSON
     with open("data/indicesSalle.json", encoding="utf-8") as f:
         jeu_tv = load(f)
