@@ -22,10 +22,8 @@
   * Bibliothèques : random, json
 
 * ### Installation :
-  * Instructions pour cloner le dépôt Git :
+  * Télécharger le dépôt Git :
   * ```git clone https://github.com/ELuzmog/pyfort-pham-mansion-a```
-
-  * Étapes pour configurer l’environnement de développement (installations nécessaires) :
 
 * ### Utilisation :
   * Dans un terminal
