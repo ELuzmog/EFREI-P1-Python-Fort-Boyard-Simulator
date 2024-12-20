@@ -48,33 +48,17 @@
 
 ### Chronologie du Projet :
 
-- 28/11/2024 :
-Création initial du répertoire sur GitHub ;
-
-- 29/11/2024 :
-Création, Développement et Concrétisation de la partie enigme_pere_fouras.py ;
-Création et Développement de la partie epreuves_mathematiques.py ;
-
-- 30/11/2024 :
-Développement et Concrétisation de la partie epreuves_mathematiques.py ;
-
-- 01/12/2024 :
-Création et Développement de la partie epreuves_hasard.py ;
-
-- 02/12/2024 :
-Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale ;
-
-- 03/12/2024 :
-Développement et Concrétisation de la partie fonction_utiles.py, epreuve_finale.py, main.py ;
-
-- 04/12/2024 :
-Première version de main.py sans l'épreuve logique, update de tous les fichiers pour mettre les chaînes de caractères en .format() ;
-
-- 12/12/2024 :
-Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code ;
-
-- 20/12/2024 :
-Ajout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py ;
+| Date | Description |
+| --- | --- |
+|28/11/2024 | Création initial du répertoire sur GitHub |
+| 29/11/2024 | Création, Développement et Concrétisation de la partie enigme_pere_fouras.py ; Création et Développement de la partie epreuves_mathematiques.py ;
+| 30/11/2024 | Développement et Concrétisation de la partie epreuves_mathematiques.py |
+| 01/12/2024 | Création et Développement de la partie epreuves_hasard.py |
+| 02/12/2024 | Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale |
+| 03/12/2024 | Développement et Concrétisation de la partie fonction_utiles.py, epreuve_finale.py, main.py |
+| 04/12/2024 | Première version de main.py sans l'épreuve logique, update de tous les fichiers pour mettre les chaînes de caractères en .format() |
+| 12/12/2024 | Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code |
+| 20/12/2024 |bAjout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py |
 
 ### Répartition des Tâches :
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;  
