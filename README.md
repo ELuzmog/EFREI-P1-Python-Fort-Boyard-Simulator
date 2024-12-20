@@ -1,31 +1,32 @@
 # Fort Boyard Simulator
 
-## Présentation Générale :
+## Présentation Générale
 
 * ### Fort Boyard Simulator : Défis, Épreuves et Trésor à la Clé
 
-* ### Contributeurs :
-  * Joseph PHAM et Calixte MANSION
+* ### Contributeurs
+  * Joseph PHAM
+  * Calixte MANSION
 
-* ### Description :
+* ### Description
   * Ce projet est une simulation inspirée de l'émission "Fort Boyard", où les joueurs participent à différentes épreuves pour récolter des clés. L'objectif final est d'accéder à la salle du trésor après avoir réussi les épreuves proposées.
 
-* ### Fonctionnalités Principales :
+* ### Fonctionnalités Principales
   * Épreuves Mathématiques : Epreuve de la Factorielle, Epreuve des Nombres Premiers, Epreuve de la Roulette Mathématique & Fonction pour la sélection aléatoire d'une épreuve
   * Épreuves de Hasard : Bonneteau, Lancer de dés & Fonction pour la sélection aléatoire d'une épreuve 
   * Épreuves Logiques : Jeu de bataille navale
   * Énigmes du Père Fouras
   * Épreuve Finale
 
-* ### Fonctionnalités Principales :
-  * Langage : ![Static Badge](https://img.shields.io/badge/Python-3.12-blue)
+* ### Fonctionnalités Principales
+  * Langage : ![Static Badge](https://img.shields.io/badge/Python-3.12-blue)  
   * Bibliothèques : random, json
 
-* ### Installation :
+* ### Installation
   * Télécharger le dépôt Git :
-  * ```git clone https://github.com/ELuzmog/pyfort-pham-mansion-a```
+  * `git clone https://github.com/ELuzmog/pyfort-pham-mansion-a`
 
-* ### Utilisation :
+* ### Utilisation
   * Dans un terminal
     * Se rendre dans le dossier cloné  
     * `cd pyfort-pham-mansion-a`
@@ -42,15 +43,15 @@
     * Participer aux épreuves  
     * Accéder à la salle du trésor  
 
-## Docmumentation Technique :
+## Documentation Technique
 
-## Journal de Bord :
+## Journal de Bord
 
-### Chronologie du Projet :
+### Chronologie du Projet
 
 | Date | Description |
 | --- | --- |
-|28/11/2024 | Création initial du répertoire sur GitHub |
+| 28/11/2024 | Création initial du répertoire sur GitHub |
 | 29/11/2024 | Création, Développement et Concrétisation de la partie enigme_pere_fouras.py ; Création et Développement de la partie epreuves_mathematiques.py ;
 | 30/11/2024 | Développement et Concrétisation de la partie epreuves_mathematiques.py |
 | 01/12/2024 | Création et Développement de la partie epreuves_hasard.py |
@@ -60,7 +61,7 @@
 | 12/12/2024 | Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code |
 | 20/12/2024 | Ajout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py |
 
-### Répartition des Tâches :
+### Répartition des Tâches
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;  
 Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py ;
 
