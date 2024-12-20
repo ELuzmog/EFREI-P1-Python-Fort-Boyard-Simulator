@@ -1,47 +1,32 @@
 # Fort Boyard Simulator
 
-- [Présentation Générale](#présentation-générale)
-- [Documentation technique](#documentation-technique)
-- [Journal de Bord](#journal-de-bord)
-- [Répartition des Tâches](#répartition-des-tâches)
-
-<details>
- <summary>Sommaire</summary>
- <ul>
-  <li><a href="#présentation-générale">Présentation Générale</a></li>
-  <li><a href="#documentation-technique">Documentation technique</a></li>
-  <li><a href="#journal-de-bord">Journal de Bord</a></li>
-  <li><a href="#répartition-des-tâches">Répartition des Tâches</a></li>
- </ul>
-</details>
-
-## Présentation Générale :
+## Présentation Générale
 
 * ### Fort Boyard Simulator : Défis, Épreuves et Trésor à la Clé
 
-* ### Contributeurs :
+* ### Contributeurs
   * Joseph PHAM
   * Calixte MANSION
 
-* ### Description :
+* ### Description
   * Ce projet est une simulation inspirée de l'émission "Fort Boyard", où les joueurs participent à différentes épreuves pour récolter des clés. L'objectif final est d'accéder à la salle du trésor après avoir réussi les épreuves proposées.
 
-* ### Fonctionnalités Principales :
+* ### Fonctionnalités Principales
   * Épreuves Mathématiques : Epreuve de la Factorielle, Epreuve des Nombres Premiers, Epreuve de la Roulette Mathématique & Fonction pour la sélection aléatoire d'une épreuve
   * Épreuves de Hasard : Bonneteau, Lancer de dés & Fonction pour la sélection aléatoire d'une épreuve 
   * Épreuves Logiques : Jeu de bataille navale
   * Énigmes du Père Fouras
   * Épreuve Finale
 
-* ### Fonctionnalités Principales :
+* ### Fonctionnalités Principales
   * Langage : ![Static Badge](https://img.shields.io/badge/Python-3.12-blue)  
   * Bibliothèques : random, json
 
-* ### Installation :
+* ### Installation
   * Télécharger le dépôt Git :
   * `git clone https://github.com/ELuzmog/pyfort-pham-mansion-a`
 
-* ### Utilisation :
+* ### Utilisation
   * Dans un terminal
     * Se rendre dans le dossier cloné  
     * `cd pyfort-pham-mansion-a`
@@ -58,11 +43,11 @@
     * Participer aux épreuves  
     * Accéder à la salle du trésor  
 
-## Docmumentation Technique :
+## Documentation Technique
 
-## Journal de Bord :
+## Journal de Bord
 
-### Chronologie du Projet :
+### Chronologie du Projet
 
 | Date | Description |
 | --- | --- |
@@ -76,7 +61,7 @@
 | 12/12/2024 | Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code |
 | 20/12/2024 | Ajout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py |
 
-### Répartition des Tâches :
+### Répartition des Tâches
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;  
 Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py ;
 
