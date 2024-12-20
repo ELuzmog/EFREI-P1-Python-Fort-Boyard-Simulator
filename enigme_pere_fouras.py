@@ -45,8 +45,7 @@ def enigme_pere_fouras() -> bool:
     # L'utilisateur a 3 tentatives pour répondre correctement à l'énigme, la variable tentives décremente à chaque demande
     while tentatives > 0:
         # Demande à l'utilisateur sa réponse à l'énigme
-        reponse_utilisateur = input("[Joueur] > Votre réponse : ")
-        reponse_utilisateur = reponse_utilisateur.lower()
+        reponse_utilisateur = input("[Joueur] > Votre réponse : ").lower()
 
         # Si la réponse de l'utlisateur et la réponse à l'énigme sont égales, renvoie True
         if reponse_utilisateur == enigme["reponse"].lower():
