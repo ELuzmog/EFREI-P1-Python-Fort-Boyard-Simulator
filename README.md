@@ -62,8 +62,10 @@
 | 20/12/2024 | Ajout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py |
 
 ### Répartition des Tâches
-Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;  
-Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py ;
+| Nom | Fichiers |
+| --- | --- |
+| Joseph | `epreuves_mathematiques.py`, `epreuves_hasard.py`, `epreuves_logiques.py`, `main.py` |  
+| Calixte | `enigme_pere_fouras.py`, `epreuve_finale.py`, `fonctions_utiles.py`, `main.py` |
 
 ## Tests et Validation :
 
