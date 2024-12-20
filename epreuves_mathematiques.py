@@ -52,7 +52,6 @@ def epreuve_math_factorielle() -> bool:
         return False
 
 
-
 """
 [3.1.3] Fonction : vérifier si un nombre est premier
 

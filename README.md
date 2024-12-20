@@ -23,7 +23,7 @@ Ce projet est une simulation inspirée de l'émission "Fort Boyard", où les jou
 
 ### Installation :
 - Instructions pour cloner le dépôt Git :
-git clone <URL_du_dépôt>
+git clone https://github.com/ELuzmog/pyfort-pham-mansion-a
 cd FortBoyardSimulator
 
 - Étapes pour configurer l’environnement de développement (installations nécessaires) :
