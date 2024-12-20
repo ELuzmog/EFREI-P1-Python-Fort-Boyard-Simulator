@@ -110,8 +110,16 @@ def epreuve_math_premier() -> int:
     n = randint(10, 20)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
 
-    # Demande la réponse au joueur
-    reponse = int(input("[Joueur] > Votre réponse : "))
+    # Saisie sécurisée de l'utilisateur
+    reponse_valide = False
+    while not reponse_valide:
+        reponse = input("[Joueur] > Votre réponse est : ")
+        # Vérifie si la saisie est un entier positif
+        if reponse.isdigit():
+            reponse_valide = True
+            reponse = int(reponse)
+        else:
+            print("[Jeu] > Veuillez entrer un nombre entier positif.")
 
     # Calcule la solution correcte
     solution = premier_plus_proche(n)
