@@ -21,6 +21,7 @@ Description :
     La fonction prend en paramètre l'indice d'un joueur actuel (0 ou 1) et renvoie l'indice du joueur suivant, soit 0 ou 1.
 """
 def suiv(joueur: int) -> int:
+    # Si joueur = 1, renvoie 0; sinon, renvoie 1
     return (joueur + 1) % 2
 
 
@@ -37,6 +38,7 @@ Description :
     La fonction génère et retourne une grille vide sous forme de liste 2D de taille 3x3. Chaque case de la grille est initialisée avec un espace vide (" ").
 """
 def grille_vide() -> list[list[str]]:
+    # Génère une grille de 3 par 3 de caractère " "
     return [[" " for _ in range(3)] for _ in range(3)]
 
 
@@ -53,9 +55,10 @@ Renvois :
 Description :
     La fonction prend en paramètres une grille (liste 2D) et une chaîne de caractères représentant un message.
 """
-def affiche_grille(grille: list[list[str]], message: str):
+def affiche_grille(grille: list[list[str]], message: str) -> None:
     print(message)
 
+    # Parcours la grille ligne par ligne et colonne par colonne et affiche le contenu de chaque case
     print("-------")
     for ligne in grille:
         print("|", end="")
@@ -96,16 +99,19 @@ Renvois :
 Description :
     La fonction crée une grille vide pour les bateaux d'un joueur. Elle demande à l'utilisateur de saisir la position des bateaux sous la forme ligne, colonne. Si la position est valide et libre, un bateau est placé à cette case en y mettant la lettre 'B'. L'utilisateur doit placer deux bateaux. La fonction retourne la grille du joueur avec les deux bateaux placés.
 """
-def init():
+def init() -> list[list[str]]:
     grille = grille_vide()
 
+    # Demande à l'utilisateur les coordonnées des bateaux de l'utilisateur
     for bateau in range(2):
         ligne, colonne = demande_position()
 
+        # Saisie sécurisée pour pas superposer 2 bateaux
         while grille[ligne][colonne] != " ":
             print("[Jeu] > La case est déjà occupée par un bateau")
             ligne, colonne = demande_position()
         
+        # Place le bateau "B" sur les coordonnées renseignées par l'utilisateur
         grille[ligne][colonne] = "B"
 
     return grille
@@ -125,7 +131,11 @@ Renvois :
 Description :
     Cette fonction gère un tour de jeu, où un joueur ou le maître du jeu effectue un tir.
 """
-def tour(joueur: int, grille_tirs_joueur: list[list[str]], grille_adversaire: list[list[str]]):
+def tour(joueur: int, grille_tirs_joueur: list[list[str]], grille_adversaire: list[list[str]]) -> None:
+    """
+    Si c'est au tour du joueur (joueur = 0), demande à l'utilisateur où tirer puis place une croix "x" ou un point "." en fonction
+    Sinon, le Gardien tire aléatoirement sur la grille, puis place une croix "x" ou un point "." en fonction
+    """
     if (joueur == 0):
         ligne, colonne = demande_position()
         print("[Joueur] > Je tire en {},{}".format(colonne-1, ligne-1))
@@ -156,14 +166,16 @@ Renvois :
 Description :
     La fonction vérifie si tous les bateaux de l'adversaire ont été coulés en comptant le nombre de cases marquées par 'x' sur la grille des tirs.
 """
-def gagne(grille_tirs_joueur: list[list[str]]):
+def gagne(grille_tirs_joueur: list[list[str]]) -> bool:
     compteur = 0
 
+    # Compte le nombre de bateaux touchés représentés par les "x"
     for ligne in grille_tirs_joueur:
         for case in ligne:
             if case == "x":
                 compteur += 1
     
+    # Si le nombre de bateaux touchés est de 2, renvoie vrai, sinon renvoie faux
     return compteur == 2
 
 
@@ -179,7 +191,7 @@ Renvois :
 Description :
     La fonction gère le placement des bateaux, le déroulement des tours de jeu et détermine le gagnant.
 """
-def jeu_bataille_navale():
+def jeu_bataille_navale() -> bool:
     print("[Gardien] > Bienvenue dans l'incroyable jeu de la bataille navale !")
     print("[Jeu] > Vous devez placer 2 bateaux chacun, et éliminer les bateaux adverses afin de gagner.")
 
@@ -198,8 +210,6 @@ def jeu_bataille_navale():
 
     grille_maitre[premier_bateau_maitre[0]][premier_bateau_maitre[1]] = "B"
     grille_maitre[second_bateau_maitre[0]][second_bateau_maitre[1]] = "B"
-
-    print("grille maitre", grille_maitre)
 
     grille_tirs_joueur = grille_vide()
     grille_tirs_maitre = grille_vide()
