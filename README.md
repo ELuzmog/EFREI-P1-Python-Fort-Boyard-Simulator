@@ -1,5 +1,15 @@
 # Fort Boyard Simulator
 
+<details>
+ <summary>Sommaire</summary>
+ <ul>
+  <li><a href="#présentation-générale">Présentation Générale</a></li>
+  <li><a href="#documentation-technique">Documentation technique</a></li>
+  <li><a href="#journal-de-bord">Journal de Bord</a></li>
+  <li><a href="#répartition-des-tâches">Répartition des Tâches</a></li>
+ </ul>
+</details>
+
 ## Présentation Générale :
 
 * ### Fort Boyard Simulator : Défis, Épreuves et Trésor à la Clé
@@ -24,7 +34,7 @@
 
 * ### Installation :
   * Télécharger le dépôt Git :
-  * ```git clone https://github.com/ELuzmog/pyfort-pham-mansion-a```
+  * `git clone https://github.com/ELuzmog/pyfort-pham-mansion-a`
 
 * ### Utilisation :
   * Dans un terminal
@@ -51,7 +61,7 @@
 
 | Date | Description |
 | --- | --- |
-|28/11/2024 | Création initial du répertoire sur GitHub |
+| 28/11/2024 | Création initial du répertoire sur GitHub |
 | 29/11/2024 | Création, Développement et Concrétisation de la partie enigme_pere_fouras.py ; Création et Développement de la partie epreuves_mathematiques.py ;
 | 30/11/2024 | Développement et Concrétisation de la partie epreuves_mathematiques.py |
 | 01/12/2024 | Création et Développement de la partie epreuves_hasard.py |
