@@ -18,7 +18,7 @@
   * Épreuve Finale
 
 * ### Fonctionnalités Principales :
-  * Langage : ![Static Badge](https://img.shields.io/badge/Python-3.12-blue) <3
+  * Langage : ![Static Badge](https://img.shields.io/badge/Python-3.12-blue)  
   * Bibliothèques : random, json
 
 * ### Installation :
