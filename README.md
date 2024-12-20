@@ -1,5 +1,10 @@
 # Fort Boyard Simulator
 
+- [Présentation Générale](#présentation-générale)
+- [Documentation technique](#documentation-technique)
+- [Journal de Bord](#journal-de-bord)
+- [Répartition des Tâches](#répartition-des-tâches)
+
 <details>
  <summary>Sommaire</summary>
  <ul>
