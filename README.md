@@ -73,6 +73,9 @@ Première version de main.py sans l'épreuve logique, update de tous les fichier
 - 12/12/2024 :
 Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code ;
 
+- 20/12/2024 :
+Ajout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py ;
+
 ### Répartition des Tâches :
 Joseph : epreuves_mathematiques.py, epreuves_hasard.py, epreuves_logiques.py, main.py ;
 Calixte : enigme_pere_fouras.py, epreuve_finale.py, fonctions_utiles.py, main.py ;
