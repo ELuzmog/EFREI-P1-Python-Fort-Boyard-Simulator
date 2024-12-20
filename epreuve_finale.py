@@ -49,7 +49,7 @@ def salle_De_Tresor() -> None:
 
         # Boucle principale pour demander les réponses au joueur
         while reponse_correcte == False and essais > 0:
-            reponse_utilisateur = input("[Joueur] > Votre réponse : ")
+            reponse_utilisateur = input("[Joueur] > Votre réponse : ").upper()
 
             # Vérifie si la réponse est correcte
             if reponse_utilisateur == mot_code:
