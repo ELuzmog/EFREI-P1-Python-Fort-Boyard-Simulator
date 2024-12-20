@@ -40,8 +40,16 @@ def epreuve_math_factorielle() -> bool:
     n = randint(1, 10)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Calculer la factorielle de {}.".format(n))
 
-    # Demande la réponse au joueur
-    reponse = int(input("[Joueur] > Votre réponse est : "))
+    # Saisie sécurisée de l'utilisateur
+    reponse_valide = False
+    while not reponse_valide:
+        reponse = input("[Joueur] > Votre réponse est : ")
+        # Vérifie si la saisie est un entier positif
+        if reponse.isdigit():
+            reponse_valide = True
+            reponse = int(reponse)
+        else:
+            print("[Jeu] > Veuillez entrer un nombre entier positif.")
 
     # Vérifie si la réponse est correcte
     if reponse == factorielle(n):
@@ -153,8 +161,16 @@ def epreuve_roulette_mathematique() -> bool:
     print("[Jeu] > Nombres sur la roulette :", nombres)
     print("[Gardien] > Calculez le résultat en combinant ces nombres avec une {}.".format(operation))
 
-    # Demande la réponse au joueur
-    reponse = int(input("[Joueur] > Votre réponse : "))
+    # Saisie sécurisée de l'utilisateur
+    reponse_valide = False
+    while not reponse_valide:
+        reponse = input("[Joueur] > Votre réponse est : ")
+        # Vérifie si la saisie est un entier positif
+        if reponse.isdigit():
+            reponse_valide = True
+            reponse = int(reponse)
+        else:
+            print("[Jeu] > Veuillez entrer un nombre entier positif.")
 
     # Vérifie si la réponse est correcte
     if reponse == resultat:
