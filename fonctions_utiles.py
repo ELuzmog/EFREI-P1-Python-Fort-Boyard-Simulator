@@ -146,6 +146,7 @@ def enregistrer_historique(contenu: list[str]) -> None:
     # Ajoute la valeur de contenu au fichier historique.txt dans le dossier output
     with open("output/historique.txt", "a") as file:
         file.writelines(contenu)
+        file.write("\n")
 
 
 """
