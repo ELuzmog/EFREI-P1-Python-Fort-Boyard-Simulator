@@ -79,7 +79,7 @@ Renvois :
     (int) : L'option choisie par le joueur correspondant à une épreuve
 
 Description :
-Affiche une liste des épreuves disponibles et permet au joueur de choisir une épreuve à réaliser.
+    Affiche une liste des épreuves disponibles et permet au joueur de choisir une épreuve à réaliser.
 """
 def menu_epreuves() -> int:
     epreuves = ["Épreuve de Mathématiques", "Épreuve de Hasard", "Épreuve de Logique", "Enigme du Père Fouras"]
@@ -111,7 +111,7 @@ Renvois :
     (int) : L'indice du joueur choisi dans la liste
 
 Description :
-Affiche les joueurs de l'équipe et permet à l'utilisateur de sélectionner un joueur pour effectuer une épreuve.
+    Affiche les joueurs de l'équipe et permet à l'utilisateur de sélectionner un joueur pour effectuer une épreuve.
 """
 def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
     # Affiche les détails de chaque joueur
@@ -134,16 +134,18 @@ def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
 Fonction : enregistrer_historique
 
 Paramètres :
-    
+    contenu (list[str]) : le texte qui doit être ajouté au fichier historique
 
 Renvois :
-    
+    Aucun
 
 Description :
-    
+    Ajoute à la fin du fichier historique.txt les valeurs du paramètre contenu
 """
-def enregistrer_historique():
-    pass
+def enregistrer_historique(contenu: list[str]) -> None:
+    # Ajoute la valeur de contenu au fichier historique.txt dans le dossier output
+    with open("output/historique.txt", "a") as file:
+        file.writelines(contenu)
 
 
 """
