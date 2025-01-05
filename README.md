@@ -70,3 +70,4 @@
 ## Tests et Validation :
 
 ### Stratégies de Test :
+Isolement des fonctions une à une pour les tester séparément et les valider, puis les ajouter dans le projet
