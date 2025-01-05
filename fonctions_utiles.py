@@ -134,7 +134,7 @@ def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
 Fonction : enregistrer_historique
 
 Paramètres :
-    contenu (list[str]) : le texte qui doit être ajouté au fichier historique
+    contenu (str) : le texte qui doit être ajouté au fichier historique
 
 Renvois :
     Aucun
@@ -142,11 +142,10 @@ Renvois :
 Description :
     Ajoute à la fin du fichier historique.txt les valeurs du paramètre contenu
 """
-def enregistrer_historique(contenu: list[str]) -> None:
-    # Ajoute la valeur de contenu au fichier historique.txt dans le dossier output
+def enregistrer_historique(contenu: str) -> None:
+    # Ajoute la valeur du paramètre contenu au fichier historique.txt dans le dossier output
     with open("output/historique.txt", "a") as file:
-        file.writelines(contenu)
-        file.write("\n")
+        file.write(contenu + "\n")
 
 
 """
