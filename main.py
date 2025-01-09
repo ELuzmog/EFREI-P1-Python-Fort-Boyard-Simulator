@@ -84,5 +84,4 @@ Description :
     Exécute la fonction principale 'jeu()' si le script est lancé directement.
 """
 if __name__ == "__main__":
-    init(autoreset=True) # Reset la couleur à chaque fin de chaîne de caractères
     jeu()
