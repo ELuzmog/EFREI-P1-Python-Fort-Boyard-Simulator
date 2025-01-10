@@ -138,7 +138,7 @@ def tour(joueur: int, grille_tirs_joueur: list[list[str]], grille_adversaire: li
     """
     if (joueur == 0):
         ligne, colonne = demande_position()
-        print("[Joueur] > Je tire en {},{}".format(colonne-1, ligne-1))
+        print("[Joueur] > Je tire en {},{}".format(ligne+1, colonne+1))
         if grille_adversaire[ligne][colonne] == "B":
             grille_tirs_joueur[ligne][colonne] = "x"
             print("[Gardien] > Tu as coulé mon bateau")
