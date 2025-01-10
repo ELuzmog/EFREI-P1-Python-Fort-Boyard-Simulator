@@ -169,16 +169,7 @@ def epreuve_roulette_mathematique() -> bool:
     print("[Jeu] > Nombres sur la roulette :", nombres)
     print("[Gardien] > Calculez le résultat en combinant ces nombres avec une {}.".format(operation))
 
-    # Saisie sécurisée de l'utilisateur
-    reponse_valide = False
-    while not reponse_valide:
-        reponse = input("[Joueur] > Votre réponse est : ")
-        # Vérifie si la saisie est un entier positif
-        if reponse.isdigit():
-            reponse_valide = True
-            reponse = int(reponse)
-        else:
-            print("[Jeu] > Veuillez entrer un nombre entier positif.")
+    reponse = input("[Joueur] > Votre réponse est : ")
 
     # Vérifie si la réponse est correcte
     if reponse == resultat:
