@@ -1,73 +1,49 @@
 # Fort Boyard Simulator
 
-## Présentation Générale
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
+![Sans dépendance](https://img.shields.io/badge/d%C3%A9pendances-aucune-2ea44f?style=flat-square)
+![Licence MIT](https://img.shields.io/badge/licence-MIT-lightgrey?style=flat-square)
 
-* ### Fort Boyard Simulator : Défis, Épreuves et Trésor à la Clé
+Fort Boyard dans le terminal : compose une équipe, gagne trois clés, puis trouve le mot-code de la salle du trésor.
 
-* ### Contributeurs
-  * Joseph PHAM
-  * Calixte MANSION
+Projet de Python de 1re année à l'EFREI (novembre et décembre 2024).
 
-* ### Description
-  * Ce projet est une simulation inspirée de l'émission "Fort Boyard", où les joueurs participent à différentes épreuves pour récolter des clés. L'objectif final est d'accéder à la salle du trésor après avoir réussi les épreuves proposées.
+## Les épreuves
 
-* ### Fonctionnalités Principales
-  * Épreuves Mathématiques : Epreuve de la Factorielle, Epreuve des Nombres Premiers, Epreuve de la Roulette Mathématique & Fonction pour la sélection aléatoire d'une épreuve
-  * Épreuves de Hasard : Bonneteau, Lancer de dés & Fonction pour la sélection aléatoire d'une épreuve 
-  * Épreuves Logiques : Jeu de bataille navale
-  * Énigmes du Père Fouras
-  * Épreuve Finale
+```mermaid
+graph LR
+    E[Équipe] --> M[Choix de l'épreuve]
+    M --> R{Réussie ?}
+    R -->|non| M
+    R -->|oui, une clé| K{3 clés ?}
+    K -->|non| M
+    K -->|oui| T[Salle du trésor]
+```
 
-* ### Fonctionnalités Principales
-  * Langage : ![Static Badge](https://img.shields.io/badge/Python-3.12-blue)  
-  * Bibliothèques : random, json
+| Épreuve | Contenu |
+|---|---|
+| Mathématiques | Factorielle, plus petit nombre premier supérieur ou égal à un nombre, ou roulette, au hasard |
+| Hasard | Bonneteau ou lancer de dés, au hasard |
+| Logique | Bataille navale contre le maître du jeu |
+| Père Fouras | Une énigme tirée parmi 48 |
 
-* ### Installation
-  * Télécharger le dépôt Git :
-  * `git clone https://github.com/ELuzmog/pyfort-pham-mansion-a`
+Dans la salle du trésor, l'équipe reçoit trois indices et dispose de trois essais. Chaque erreur donne un indice de plus. Le déroulement de la partie est enregistré dans `output/historique.txt`.
 
-* ### Utilisation
-  * Dans un terminal
-    * Se rendre dans le dossier cloné  
-    * `cd pyfort-pham-mansion-a`
-  * Exécuter le programme
-    * `python3 main.py`
+## Jouer
 
-  * Dans PyCharm
-    *  Ouvrir le dossier cloné dans l'environnement de travail
-    *  Lancé le programme `main.py` avec la flèche verte
+Python 3.12 suffit, il n'y a rien à installer.
 
-  * Éventuellement, des exemples de commandes ou des cas d'utilisation :
-  * Suivez les instructions affichées dans le terminal pour :  
-    * Composer une équipe  
-    * Participer aux épreuves  
-    * Accéder à la salle du trésor  
+```bash
+git clone https://github.com/ELuzmog/EFREI-P1-Python-Fort-Boyard-Simulator.git
+cd EFREI-P1-Python-Fort-Boyard-Simulator
+python3 main.py
+```
 
-## Documentation Technique
+## Qui a fait quoi
 
-## Journal de Bord
+| | Fichiers |
+|---|---|
+| Joseph Pham | `epreuves_mathematiques.py`, `epreuves_hasard.py`, `epreuves_logiques.py`, `main.py` |
+| Calixte Mansion | `enigme_pere_fouras.py`, `epreuve_finale.py`, `fonctions_utiles.py`, `main.py` |
 
-### Chronologie du Projet
-
-| Date | Description |
-| --- | --- |
-| 28/11/2024 | Création initial du répertoire sur GitHub |
-| 29/11/2024 | Création, Développement et Concrétisation de la partie enigme_pere_fouras.py ; Création et Développement de la partie epreuves_mathematiques.py ;
-| 30/11/2024 | Développement et Concrétisation de la partie epreuves_mathematiques.py |
-| 01/12/2024 | Création et Développement de la partie epreuves_hasard.py |
-| 02/12/2024 | Développement et Concrétisation de la partie epreuves_hasard.py + Création et Développement de la partie epreuves_logiques.py avec le jeu de la bataille navale |
-| 03/12/2024 | Développement et Concrétisation de la partie fonction_utiles.py, epreuve_finale.py, main.py |
-| 04/12/2024 | Première version de main.py sans l'épreuve logique, update de tous les fichiers pour mettre les chaînes de caractères en .format() |
-| 12/12/2024 | Ajout de commentaires sur l'ensemble du projet afin de faciliter la compréhension du code |
-| 20/12/2024 | Ajout de la saisie sécurisée pour epreuves_mathematiques.py, epreuves_hasard.py, enigme_pere_fouras.py, epreuve_finale.py |
-
-### Répartition des Tâches
-| Nom | Fichiers |
-| --- | --- |
-| Joseph | `epreuves_mathematiques.py`, `epreuves_hasard.py`, `epreuves_logiques.py`, `main.py` |  
-| Calixte | `enigme_pere_fouras.py`, `epreuve_finale.py`, `fonctions_utiles.py`, `main.py` |
-
-## Tests et Validation :
-
-### Stratégies de Test :
-Isolement des fonctions une à une pour les tester séparément et les valider, puis les ajouter dans le projet.
+Code sous licence [MIT](LICENSE).
