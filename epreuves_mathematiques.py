@@ -17,7 +17,7 @@ Paramètres :
 Renvois :
     resultat (int) : La valeur de la factorielle de n
 """
-def factorielle(n) -> bool:
+def factorielle(n) -> int:
     # Initialisation du résultat à 1
     resultat = 1
     # Boucle pour multiplier chaque entier de 1 à n
@@ -105,7 +105,7 @@ Paramètres :
 Renvois :
     (bool) : True si le joueur a répondu correctement, False sinon
 """
-def epreuve_math_premier() -> int:
+def epreuve_math_premier() -> bool:
     # Génère un nombre aléatoire entre 10 et 20
     n = randint(10, 20)
     print("[Gardien] > Êtes-vous prêt ? C'est l'heure de l'épreuve de Mathématiques ! Trouver le nombre premier supérieur ou égal à {}.".format(n))
@@ -169,7 +169,14 @@ def epreuve_roulette_mathematique() -> bool:
     print("[Jeu] > Nombres sur la roulette :", nombres)
     print("[Gardien] > Calculez le résultat en combinant ces nombres avec une {}.".format(operation))
 
-    reponse = input("[Joueur] > Votre réponse est : ")
+    # Saisie sécurisée de l'utilisateur (le résultat peut être négatif avec une soustraction)
+    reponse_valide = False
+    while not reponse_valide:
+        try:
+            reponse = int(input("[Joueur] > Votre réponse est : "))
+            reponse_valide = True
+        except ValueError:
+            print("[Jeu] > Veuillez entrer un nombre entier.")
 
     # Vérifie si la réponse est correcte
     if reponse == resultat:

@@ -22,6 +22,27 @@ def introduction():
 
 
 """
+Fonction : demander_entier
+
+Paramètres :
+    message (str) : Le message affiché au joueur
+    maximum (int) : La plus grande valeur acceptée
+
+Renvois :
+    (int) : Un nombre entier compris entre 1 et maximum
+
+Description :
+    Redemande la saisie tant que le joueur n'entre pas un nombre valide.
+"""
+def demander_entier(message: str, maximum: int) -> int:
+    while True:
+        saisie = input(message)
+        if saisie.isdecimal() and 1 <= int(saisie) <= maximum:
+            return int(saisie)
+        print("[Jeu] > Il faut un nombre entre 1 et {}.".format(maximum))
+
+
+"""
 Fonction : composer_equipe
 
 Paramètres :
@@ -36,12 +57,8 @@ Description :
 """
 def composer_equipe() -> list[dict[str, str, str, int]]:
     # Demande le nombre de joueurs
-    nombre_joueur = int(input("[Joueur] > Combien de joueurs souhaitez-vous avoir ? "))
+    nombre_joueur = demander_entier("[Joueur] > Combien de joueurs souhaitez-vous avoir ? (1 à 3) ", 3)
 
-    while nombre_joueur > 3 or nombre_joueur <= 0:
-        print("[Jeu] > Le nombre de joueurs doit être inférieur à 3 et supérieur à 0")
-        nombre_joueur = int(input("[Joueur] > Combien de joueurs souhaitez-vous avoir ? "))
-    
     equipe = []
     leader = False # Pas encore de leader assigné
 
@@ -91,14 +108,7 @@ def menu_epreuves() -> int:
         print("{}. {}".format(i+1, epreuves[i]))
 
     # Demande le choix de l'épreuve
-    choix = int(input("[Joueur] > Votre choix d'épreuve : "))
-
-    # Valide le choix de l'utilisateur
-    while choix <= 0 or choix > 4:
-        print("[Jeu] > Il faut un nombre entre 1 et 4.")
-        choix = int(input("[Joueur] > Votre choix d'épreuve : "))
-
-    return choix
+    return demander_entier("[Joueur] > Votre choix d'épreuve : ", len(epreuves))
 
 
 """
@@ -120,14 +130,7 @@ def choisir_joueur(equipe: list[dict[str, str, str, int]]) -> int:
         print("{}. {}, ({}) - {}".format(i+1, joueur['nom'], joueur['profession'], joueur['role']))
 
     print("[Gardien] > Quel joueur souhaitez-vous envoyer ?")
-    choix = int(input("[Joueur] > Votre choix de joueur : "))
-
-    # Valide le choix de l'utilisateur
-    while choix <= 0 or choix > 4:
-        print("[Jeu] > Il faut un nombre entre 1 et {}.".format(len(equipe)))
-        choix = int(input("[Joueur] > Votre choix de joueur: "))
-
-    return choix
+    return demander_entier("[Joueur] > Votre choix de joueur : ", len(equipe))
 
 
 """
@@ -144,7 +147,7 @@ Description :
 """
 def enregistrer_historique(contenu: str) -> None:
     # Ajoute la valeur du paramètre contenu au fichier historique.txt dans le dossier output
-    with open("output/historique.txt", "a") as file:
+    with open("output/historique.txt", "a", encoding="utf-8") as file:
         file.write(contenu + "\n")
 
 

@@ -81,10 +81,14 @@ Description :
     La fonction demande à l'utilisateur de saisir une position valide sur la grille.
 """
 def demande_position() -> (int, int):
-    position_joueur1 = input("[Joueur] > Entrez la position (ligne,colonne) entre 1 et 3 (ex: 1,2) : ")
-    ligne = int(position_joueur1[0])
-    colonne = int(position_joueur1[2])
-    return (ligne-1, colonne-1) # Pour correspondre avec l'indexation des listes
+    while True:
+        position = input("[Joueur] > Entrez la position (ligne,colonne) entre 1 et 3 (ex: 1,2) : ")
+        valeurs = [valeur.strip() for valeur in position.split(",")]
+
+        # Saisie sécurisée : deux nombres entre 1 et 3, séparés par une virgule
+        if len(valeurs) == 2 and valeurs[0] in ("1", "2", "3") and valeurs[1] in ("1", "2", "3"):
+            return (int(valeurs[0])-1, int(valeurs[1])-1) # Pour correspondre avec l'indexation des listes
+        print("[Jeu] > Position invalide. Écrivez par exemple 1,2.")
 
 
 """
@@ -146,7 +150,7 @@ def tour(joueur: int, grille_tirs_joueur: list[list[str]], grille_adversaire: li
             grille_tirs_joueur[ligne][colonne] = "."
     else:
         ligne, colonne = randint(0, 2), randint(0, 2)
-        print("[Gardien] > Je tire en {},{}.".format(colonne+1, ligne+1))
+        print("[Gardien] > Je tire en {},{}.".format(ligne+1, colonne+1))
         if grille_adversaire[ligne][colonne] == "B":
             grille_tirs_joueur[ligne][colonne] = "x"
             print("[Joueur] > Tu as coulé mon bateau.")
@@ -205,7 +209,7 @@ def jeu_bataille_navale() -> bool:
     second_bateau_maitre = (randint(0, 2), randint(0, 2))
 
     # Vérifie que les bateaux ne se chevauchent pas
-    while second_bateau_maitre[0] == premier_bateau_maitre[0] or second_bateau_maitre[1] == premier_bateau_maitre[1]:
+    while second_bateau_maitre == premier_bateau_maitre:
         second_bateau_maitre = (randint(0, 2), randint(0, 2))
 
     grille_maitre[premier_bateau_maitre[0]][premier_bateau_maitre[1]] = "B"
